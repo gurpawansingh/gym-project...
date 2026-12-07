@@ -1,0 +1,32 @@
+export const programs = [
+  {
+    id: 'strength',
+    category: 'Strength',
+    name: 'Strength Training',
+    duration: '60 min',
+    imageAlt: 'Athlete lifting a loaded barbell from the gym floor',
+    description: 'Build confidence with free weights, compound lifts, and a plan that progresses with you.',
+    session: 'Warm up, practice the main lift with a coach, and finish with accessory work at a load that suits you.',
+    suitableFor: 'First-time lifters and experienced members',
+  },
+  {
+    id: 'conditioning',
+    category: 'Conditioning',
+    name: 'Group Conditioning',
+    duration: '45 min',
+    imageAlt: 'Athlete using battle ropes during a conditioning session',
+    description: 'Build your engine with coach-led circuits, intervals, and full-body training.',
+    session: 'Rotate through short stations that mix bodyweight exercises, kettlebells, and cardio, with rest between rounds.',
+    suitableFor: 'All levels, with low-impact options',
+  },
+  {
+    id: 'mobility',
+    category: 'Mobility',
+    name: 'Mobility & Recovery',
+    duration: '40 min',
+    imageAlt: 'Athlete practicing a low lunge on a training mat',
+    description: 'Work on range of motion and stability with guided movement at an easier pace.',
+    session: 'Practice controlled joint movements, balance drills, and stretches for areas that feel tight after training.',
+    suitableFor: 'All levels and active recovery days',
+  },
+];

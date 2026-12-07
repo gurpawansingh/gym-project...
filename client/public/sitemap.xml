@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Set the site URL before publishing. Include public routes as they are built. -->
+  <url>
+    <loc>https://fitforge.example/</loc>
+  </url>
+  <url><loc>https://fitforge.example/equipment</loc></url>
+  <url><loc>https://fitforge.example/academy</loc></url>
+  <url><loc>https://fitforge.example/software</loc></url>
+  <url><loc>https://fitforge.example/apparel</loc></url>
+  <url><loc>https://fitforge.example/exercises</loc></url>
+  <url><loc>https://fitforge.example/nutrition</loc></url>
+  <url><loc>https://fitforge.example/appointments</loc></url>
+  <url><loc>https://fitforge.example/franchise</loc></url>
+</urlset>

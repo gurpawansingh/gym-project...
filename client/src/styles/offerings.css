@@ -1,0 +1,431 @@
+.site-nav {
+  gap: clamp(.9rem, 1.9vw, 1.8rem);
+}
+
+.site-nav a[aria-current="page"] {
+  color: var(--accent);
+}
+
+.gym-offerings {
+  scroll-margin-top: var(--header-height);
+}
+
+.ecosystem-section {
+  padding-top: clamp(3rem, 4.7vw, 4.4rem);
+}
+
+.ecosystem-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.ecosystem-card {
+  position: relative;
+  display: grid;
+  grid-column: span 4;
+  align-items: end;
+  min-height: 17rem;
+  overflow: hidden;
+  isolation: isolate;
+  border: 1px solid #45413e;
+  border-radius: 8px;
+  background: #191716;
+}
+
+.ecosystem-gym, .ecosystem-equipment {
+  grid-column: span 6;
+  min-height: clamp(17.5rem, 25vw, 22rem);
+}
+
+.ecosystem-card img, .software-art {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transition: transform 260ms ease;
+}
+
+.ecosystem-card img {
+  object-fit: cover;
+  object-position: center 48%;
+}
+
+.ecosystem-card::after {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(0deg, #0d0c0c 1%, rgb(13 12 12 / .84) 25%, rgb(13 12 12 / .44) 55%, rgb(13 12 12 / .04) 100%);
+  content: "";
+}
+
+.ecosystem-card:hover {
+  border-color: var(--accent);
+}
+
+.ecosystem-card:is(:hover, :focus-visible) img {
+  transform: scale(1.045);
+}
+
+.ecosystem-card-copy {
+  padding: clamp(1.15rem, 2.2vw, 1.85rem);
+}
+
+.ecosystem-card h3 {
+  font: 800 clamp(2.25rem, 4.5vw, 3.5rem) / .95 var(--display);
+  text-transform: uppercase;
+}
+
+.ecosystem-card p {
+  max-width: 25rem;
+  margin-top: .4rem;
+  color: #e1dcd7;
+}
+
+.training-film-section {
+  border-block: 1px solid var(--border);
+  background: #141414;
+}
+
+.training-film-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 4rem);
+}
+
+.training-film-player {
+  min-width: 0;
+  margin: 0;
+}
+
+.training-film-player video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 1px solid #5a4134;
+  border-radius: 9px;
+  background: #101010;
+  object-fit: cover;
+}
+
+.training-film-player figcaption {
+  margin-top: .55rem;
+  color: var(--muted);
+  font-size: .875rem;
+}
+
+.training-film-copy > p:not(.section-label) {
+  max-width: 30rem;
+  margin-block: .9rem 1.3rem;
+  color: var(--muted);
+}
+
+.ecosystem-card span {
+  display: inline-block;
+  margin-top: .65rem;
+  color: #ff9679;
+  font-size: .875rem;
+  font-weight: 750;
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+
+.software-art, .software-hero-art {
+  display: grid;
+  place-items: center;
+  color: #ff8f71;
+  background:
+    radial-gradient(ellipse at 65% 22%, #50362d, transparent 65%),
+    repeating-linear-gradient(0deg, transparent 0 29px, #ffffff13 30px 31px),
+    repeating-linear-gradient(90deg, transparent 0 29px, #ffffff13 30px 31px),
+    #201b19;
+}
+
+.software-art {
+  align-items: start;
+  justify-items: end;
+  padding: 1.5rem 2rem;
+}
+
+.software-art svg {
+  width: clamp(5rem, 10vw, 8.5rem);
+  height: auto;
+  transform: rotate(-13deg);
+}
+
+.gym-layout .button {
+  margin-top: 1.3rem;
+}
+
+.community-section {
+  padding-bottom: 0;
+}
+
+.community-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.community-card {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: 19rem;
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+  overflow: hidden;
+  isolation: isolate;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #161616;
+}
+
+.community-card img {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+}
+
+.community-card:has(img)::after {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(90deg, #121111 0%, rgb(18 17 17 / .84) 30%, rgb(18 17 17 / .25) 100%), linear-gradient(0deg, #121111 0%, transparent 60%);
+  content: "";
+}
+
+.community-card .display-heading {
+  max-width: 25rem;
+  font-size: clamp(2.65rem, 3.9vw, 4rem);
+}
+
+.community-card p:not(.section-label) {
+  max-width: 21rem;
+  margin-top: .75rem;
+  color: #e4ded8;
+}
+
+.community-card .button {
+  margin-top: 1rem;
+}
+
+.partner-card {
+  background:
+    radial-gradient(ellipse at 85% 0%, #623526, transparent 68%),
+    repeating-linear-gradient(128deg, transparent 0 37px, #ffbda312 38px 39px),
+    #1b1716;
+}
+
+.offering-hero {
+  padding-block: clamp(3.25rem, 6vw, 6rem);
+  border-bottom: 1px solid var(--border);
+  background: #171615;
+}
+
+.offering-hero-layout {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1fr);
+  gap: clamp(1.8rem, 5vw, 5rem);
+  align-items: center;
+}
+
+.offering-hero-copy .display-heading {
+  font-size: clamp(3.3rem, 6vw, 5.9rem);
+}
+
+.offering-back {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-bottom: .6rem;
+  color: var(--muted);
+  font-size: .875rem;
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+
+.offering-back:hover {
+  color: var(--accent);
+}
+
+.offering-hero-copy p:not(.section-label) {
+  max-width: 28rem;
+  margin-block: 1rem 1.4rem;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+.offering-hero-image {
+  width: 100%;
+  aspect-ratio: 1.5;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.software-hero-art svg {
+  width: clamp(6rem, 20vw, 14rem);
+  height: auto;
+}
+
+.offering-items {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.offering-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .85rem;
+  padding: clamp(1.15rem, 2.5vw, 2rem);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+.offering-item > svg {
+  color: var(--accent);
+}
+
+.offering-item h3 {
+  font: 800 2.35rem / .98 var(--display);
+  text-transform: uppercase;
+}
+
+.offering-item p, .offering-section-note {
+  color: var(--muted);
+}
+
+.offering-item ul {
+  display: grid;
+  gap: .3rem;
+  padding-left: 1rem;
+  list-style: disc;
+}
+
+.offering-item li::marker {
+  color: var(--accent);
+}
+
+.offering-section-note {
+  margin-block: .75rem 1.25rem;
+}
+
+.software-preview {
+  max-width: 58rem;
+  padding: clamp(.65rem, 3vw, 1.5rem);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+.software-filters button {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+}
+
+.software-table {
+  width: 100%;
+  margin-top: .95rem;
+  table-layout: fixed;
+  text-align: left;
+}
+
+.software-table caption {
+  margin-bottom: .5rem;
+  color: var(--muted);
+  font-size: .875rem;
+  text-align: left;
+}
+
+.software-table th, .software-table td {
+  padding: .7rem clamp(.3rem, 1.2vw, .9rem);
+  border-top: 1px solid var(--border);
+  overflow-wrap: anywhere;
+}
+
+.software-table thead th:first-child {
+  width: 44%;
+}
+
+.software-table thead th {
+  color: var(--muted);
+  font-size: .875rem;
+}
+
+.software-table tbody th {
+  font-weight: 650;
+}
+
+.callback-form .form-error {
+  color: #ffae98;
+}
+
+.callback-form .button:disabled {
+  opacity: .6;
+  cursor: wait;
+}
+
+@media (max-width: 1100px) {
+  .site-nav {
+    gap: 0;
+  }
+}
+
+@media (max-width: 760px) {
+  .ecosystem-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .training-film-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .ecosystem-card {
+    grid-column: span 1;
+  }
+
+  .ecosystem-gym {
+    grid-column: span 2;
+  }
+
+  .community-grid, .offering-hero-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .offering-items {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+@media (max-width: 520px) {
+  .ecosystem-grid, .offering-items {
+    grid-template-columns: 1fr;
+  }
+
+  .ecosystem-gym {
+    grid-column: span 1;
+  }
+
+  .ecosystem-card {
+    min-height: 14rem;
+  }
+
+  .ecosystem-gym, .ecosystem-equipment {
+    min-height: 16.5rem;
+  }
+
+  .software-table {
+    font-size: .9rem;
+  }
+}

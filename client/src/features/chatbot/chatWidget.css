@@ -1,0 +1,216 @@
+.chat-widget {
+  position: fixed;
+  z-index: 30;
+  right: max(1.25rem, env(safe-area-inset-right));
+  bottom: max(1.25rem, env(safe-area-inset-bottom));
+  font-size: .9rem;
+}
+
+.chat-launcher, .chat-icon-button, .chat-send {
+  display: grid;
+  place-items: center;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+
+.chat-launcher {
+  width: 58px;
+  height: 58px;
+  margin-left: auto;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--ink);
+  box-shadow: 0 8px 26px rgb(0 0 0 / .38);
+  transition: background-color 160ms, transform 160ms;
+}
+
+.chat-launcher:hover {
+  background: var(--accent-hover);
+  transform: translateY(-2px);
+}
+
+.chat-panel {
+  display: flex;
+  flex-direction: column;
+  width: min(24rem, calc(100vw - 2rem));
+  height: min(38rem, calc(100dvh - 7rem));
+  margin-bottom: .8rem;
+  overflow: hidden;
+  border: 1px solid #47433f;
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: 0 18px 56px rgb(0 0 0 / .5);
+}
+
+.chat-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: .9rem 1rem;
+  border-bottom: 1px solid var(--border);
+  background: #151515;
+}
+
+.chat-status {
+  display: flex;
+  align-items: center;
+  gap: .45rem;
+  color: var(--muted);
+  font-size: .7rem;
+  font-weight: 750;
+  letter-spacing: .1em;
+}
+
+.chat-status span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #69c78a;
+}
+
+.chat-header h2 {
+  margin-top: .15rem;
+  font: 700 1.6rem / 1.1 var(--display);
+}
+
+.chat-icon-button {
+  width: 44px;
+  height: 44px;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text);
+}
+
+.chat-icon-button:hover {
+  background: var(--raised);
+}
+
+.chat-messages {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .7rem;
+  min-height: 0;
+  padding: 1rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.chat-message {
+  max-width: 92%;
+  margin: 0;
+  padding: .7rem .8rem;
+  border: 1px solid var(--border);
+  border-radius: 10px 10px 10px 3px;
+  background: #22211f;
+  color: var(--text);
+  line-height: 1.5;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+.chat-message-user {
+  align-self: flex-end;
+  border-color: #9c4a34;
+  border-radius: 10px 10px 3px 10px;
+  background: #4a2a21;
+}
+
+.chat-suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+  padding: 0 1rem .75rem;
+}
+
+.chat-suggestions button, .chat-actions button {
+  min-height: 40px;
+  padding: .45rem .65rem;
+  border: 1px solid #5b5652;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text);
+  font-size: .8rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.chat-suggestions button:hover, .chat-actions button:hover {
+  border-color: var(--accent);
+  color: var(--text);
+}
+
+.chat-form {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  padding: .75rem 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.chat-form input {
+  width: 100%;
+  min-width: 0;
+  min-height: 46px;
+  padding: .6rem .75rem;
+  border: 1px solid #5b5652;
+  border-radius: 6px;
+  background: #101010;
+  color: var(--text);
+  font: inherit;
+}
+
+.chat-form input::placeholder {
+  color: #bcbab7;
+  opacity: 1;
+}
+
+.chat-send {
+  flex: 0 0 46px;
+  width: 46px;
+  height: 46px;
+  border-radius: 6px;
+  background: var(--accent);
+  color: var(--ink);
+}
+
+.chat-send:hover:not(:disabled) {
+  background: var(--accent-hover);
+}
+
+.chat-send:disabled {
+  cursor: not-allowed;
+  opacity: .48;
+}
+
+.chat-actions {
+  display: flex;
+  gap: .5rem;
+  padding: 0 1rem .9rem;
+}
+
+.chat-actions button {
+  flex: 1;
+  min-height: 42px;
+  text-align: center;
+}
+
+@media (max-width: 520px) {
+  .chat-widget {
+    right: max(.75rem, env(safe-area-inset-right));
+    bottom: max(.75rem, env(safe-area-inset-bottom));
+  }
+
+  .chat-launcher {
+    width: 54px;
+    height: 54px;
+  }
+
+  .chat-panel {
+    width: calc(100vw - 1.5rem);
+    height: min(38rem, calc(100dvh - 6.5rem));
+    margin-bottom: .65rem;
+  }
+}

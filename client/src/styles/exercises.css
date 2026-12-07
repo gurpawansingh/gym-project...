@@ -1,0 +1,161 @@
+.exercise-preview {
+  padding-block: clamp(2.5rem, 5vw, 4.5rem);
+  border-top: 1px solid var(--border);
+  background: #191614;
+}
+
+.exercise-preview-layout {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 4rem);
+}
+
+.exercise-preview-layout > img,
+.exercise-player video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 1px solid #5a4134;
+  border-radius: 9px;
+  background: #101010;
+}
+
+.exercise-preview-layout p:not(.section-label) {
+  max-width: 28rem;
+  margin-block: .8rem 1.2rem;
+  color: var(--muted);
+}
+
+.exercise-hero .offering-hero-layout {
+  grid-template-columns: minmax(0, .72fr) minmax(0, 1fr);
+}
+
+.exercise-player {
+  scroll-margin-block: calc(var(--header-height) + 12px) 1rem;
+  min-width: 0;
+}
+
+.exercise-player figcaption {
+  margin-top: .65rem;
+  color: var(--muted);
+  font-size: .875rem;
+}
+
+.exercise-chapters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-top: .75rem;
+}
+
+.exercise-chapters button {
+  display: inline-flex;
+  flex: 1 1 auto;
+  align-items: center;
+  justify-content: center;
+  gap: .45rem;
+  min-height: 44px;
+  padding: .45rem .6rem;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  background: var(--surface);
+  font-size: .875rem;
+  font-weight: 650;
+}
+
+.exercise-chapters button:hover {
+  border-color: var(--accent);
+  background: var(--raised);
+}
+
+.exercise-chapters span, .exercise-card .exercise-category {
+  color: var(--accent);
+}
+
+.exercise-chapters span {
+  font-variant-numeric: tabular-nums;
+}
+
+.exercise-card .exercise-category {
+  font-size: .875rem;
+  font-weight: 750;
+}
+
+.exercise-card dl {
+  display: grid;
+  gap: .3rem;
+  width: 100%;
+}
+
+.exercise-card dl div {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: .5rem;
+}
+
+.exercise-card dt {
+  color: var(--muted);
+}
+
+.exercise-card dd {
+  font-weight: 650;
+}
+
+.exercise-instructions {
+  width: 100%;
+  border-block-start: 1px solid var(--border);
+}
+
+.exercise-instructions summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  min-height: 44px;
+  font-weight: 700;
+  list-style: none;
+}
+
+.exercise-instructions summary::-webkit-details-marker {
+  display: none;
+}
+
+.exercise-instructions summary svg {
+  color: var(--accent);
+}
+
+.exercise-instructions[open] summary svg {
+  transform: rotate(45deg);
+}
+
+.exercise-instructions ol {
+  display: grid;
+  gap: .5rem;
+  margin: .35rem 0 .75rem 1.2rem;
+  color: var(--muted);
+  list-style: decimal;
+}
+
+.exercise-instructions a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--muted);
+  font-size: .875rem;
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+
+.exercise-watch {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+}
+
+@media (max-width: 760px) {
+  .exercise-preview-layout,
+  .exercise-hero .offering-hero-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

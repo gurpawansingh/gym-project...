@@ -1,0 +1,167 @@
+.nutrition-preview {
+  border-bottom: 1px solid var(--border);
+  background: #1a1715;
+}
+
+.nutrition-preview-layout, .meal-layout {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.5rem, 5vw, 4.25rem);
+  align-items: center;
+}
+
+.nutrition-preview-layout > img, .meal-layout > img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.nutrition-preview-layout > img {
+  border: 1px solid var(--border);
+}
+
+.nutrition-preview-layout p:not(.section-label) {
+  max-width: 28rem;
+  margin-block: .9rem 1.2rem;
+  color: var(--muted);
+}
+
+.nutrition-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .65rem;
+}
+
+.nutrient-card {
+  gap: .65rem;
+}
+
+.nutrient-card .nutrient-foods {
+  margin-top: auto;
+  color: var(--text);
+  font-weight: 600;
+}
+
+.nutrition-meals {
+  background: #ebe6dc;
+  color: var(--ink);
+  color-scheme: light;
+}
+
+.nutrition-meals .section-label {
+  color: #94391f;
+}
+
+.meal-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .55rem 1.15rem;
+  margin-block: 1.4rem 1.65rem;
+}
+
+.meal-controls .filters {
+  color-scheme: dark;
+}
+
+.meal-diet-filter {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  min-height: 44px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.meal-diet-filter input {
+  width: 1.1rem;
+  height: 1.1rem;
+  accent-color: #94391f;
+}
+
+.meal-layout {
+  align-items: start;
+}
+
+.meal-layout > img {
+  border: 1px solid #cabfb2;
+}
+
+.meal-content > h3 {
+  font: 800 clamp(2rem, 3vw, 2.85rem) / 1 var(--display);
+  text-transform: uppercase;
+}
+
+.meal-content > p {
+  margin-block: .5rem 1rem;
+  color: #4e4541;
+}
+
+.meal-list {
+  display: grid;
+  gap: .65rem;
+}
+
+.meal-card {
+  padding: .85rem 1rem;
+  border: 1px solid #cec4b8;
+  border-radius: 7px;
+  background: #f7f2e9;
+}
+
+.meal-card > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .1rem .55rem;
+}
+
+.meal-card h4 {
+  font-size: 1.03rem;
+  font-weight: 750;
+}
+
+.meal-card span {
+  color: #843018;
+  font-size: .875rem;
+  font-weight: 700;
+}
+
+.meal-card p {
+  margin-top: .3rem;
+  color: #4e4541;
+}
+
+.nutrition-sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .2rem 1.15rem;
+  margin-top: .75rem;
+}
+
+.nutrition-sources a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--muted);
+  font-size: .875rem;
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+
+.nutrition-sources a:hover {
+  color: var(--text);
+}
+
+.nutrition-meals .nutrition-sources a {
+  color: #6d3e2a;
+}
+
+@media (max-width: 760px) {
+  .nutrition-preview-layout, .meal-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

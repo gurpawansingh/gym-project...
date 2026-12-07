@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /member/
+Disallow: /trainer/
+Disallow: /admin/
